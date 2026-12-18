@@ -1,1 +1,1 @@
-# JRPGTogether-Releases
+# rt-builds
